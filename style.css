@@ -1,32 +1,53 @@
 *{
-    margin:0px;
-    padding: 0px;;
-}.container{
-    width: 1000px;
-    height: 1000px;
-    background: linear-gradient(rgb(24, 23, 22),rgb(21, 20, 17),rgb(47, 45, 41));
-    display:flex;
+    margin: 0px;
+    padding: 0px;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(rgb(200, 198, 196), rgb(137, 135, 130), rgb(140, 137, 132));
+    display: flex;
     align-items: center;
     justify-content: center;
 }
 .calculator{
-
-   padding:20px ;
-   
-    background:rgb(67, 78, 114);
+    padding: 20px;
+    background: rgb(203, 136, 82);
     border-radius: 10px;
-
 }
 .calculator input{
-   border:0;
-   outline:0;
+    border: 0;
+    outline: 0;
     height: 50px;
     width: 50px;
-    font-size: 30px; */
-    /* text-align: right; */
+    font-size: 20px;
     border-radius: 10px;
-    margin-bottom: 20px;
-    margin-right: 20px;
-    box- shadow: -8px -8px -15px black;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    box-shadow: -4px -4px 10px rgba(255, 255, 255, 0.2),
+                 4px 4px 10px rgba(0, 0, 0, 0.2);
     cursor: pointer;
+    background: rgba(255, 255, 255, 0.1);
+}
+.display{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    width: 100%;
+}
+.calculator .display input{
+    display: block;
+    width: 100%;
+    height: 60px;
+    padding: 10px;
+    text-align: right;
+    background: #fff;
+    color: #000;
+    cursor: text;
+}
+form input.equal{
+    width: 110px;
+}
+form input.operator{
+    color: rgb(28, 217, 72);
 }
